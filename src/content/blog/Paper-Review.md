@@ -7,7 +7,6 @@ tags:
   - AI Security
   - Agentic AI
   - Paper Review
-  - Knights Frontier
 draft: false
 ---
 
