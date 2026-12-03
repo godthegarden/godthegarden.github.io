@@ -2,7 +2,7 @@
 title: "Personal Reflection | 지금의 나, 그리고 앞으로의 7개월"
 description: "Reflecting on my values, personal growth, and goals for the next seven months."
 publishedAt: 2026-11-15
-category: activities
+category: research-conferences
 tags:
   - Personal
   - Reflection

@@ -1,8 +1,8 @@
 ---
 title: "Paper Review | Cloak, Honey, Trap: Proactive Defenses Against LLM Agents"
 description: "Exploring proactive defenses against LLM agents and the challenges of agent reliability and behavior control."
-publishedAt: 2026-11-28
-category: activities
+publishedAt: 2026-11-30
+category: research-conferences
 tags:
   - AI Security
   - Agentic AI
